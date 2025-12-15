@@ -2,7 +2,7 @@
 
 ## Project info
 
-**URL**: https://cashbit.vercel.app
+**URL**: cashbit-sage.vercel.app
 
 
 **Use your preferred IDE**
